@@ -1,0 +1,5 @@
+pyspark==4.1.1
+pyiceberg[pyarrow,sql-sqlite,pyiceberg-core]==0.12.0
+boto3==1.44.20
+duckdb==2.0.1
+pytest==9.2.0

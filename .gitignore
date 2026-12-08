@@ -1,0 +1,10 @@
+.DS_Store
+.idea/
+.env
+.env.*
+.credentials.json
+__pycache__/
+.venv/
+.pytest_cache/
+.work/
+work/
