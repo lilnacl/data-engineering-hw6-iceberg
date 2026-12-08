@@ -105,6 +105,6 @@ def compare_reference(spark, legacy, gold, reference):
         "legacy_rule_differences": differences, "top10_frequency_matches": top_equal,
         "saved_salary_effects_checked": len(effects), "saved_salary_effects_differences": effect_differences,
         "new_salary_rules_changes": changes,
-        "explanation": "ДЗ3: только RUR, gross=false; зарплатные эффекты с порогом 10. ДЗ5: все доступные валюты, курс ЦБ на дату публикации, gross=true умножается на 0.87; первая версия медиан с порогом 30."
+        "explanation": "ДЗ3: только RUR, gross=false; зарплатные эффекты с порогом 10. ДЗ6: все доступные валюты, курс ЦБ на дату публикации, gross=true умножается на 0.87; первая версия медиан с порогом 30."
     })
     old.unpersist()
