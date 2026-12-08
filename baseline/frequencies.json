@@ -1,0 +1,230 @@
+{
+  "1": {
+    "keys": 969,
+    "occurrences": 15519,
+    "top10": [
+      {
+        "skills": [
+          "go"
+        ],
+        "count": 2354
+      },
+      {
+        "skills": [
+          "postgresql"
+        ],
+        "count": 1117
+      },
+      {
+        "skills": [
+          "docker"
+        ],
+        "count": 716
+      },
+      {
+        "skills": [
+          "sql"
+        ],
+        "count": 563
+      },
+      {
+        "skills": [
+          "git"
+        ],
+        "count": 560
+      },
+      {
+        "skills": [
+          "linux"
+        ],
+        "count": 497
+      },
+      {
+        "skills": [
+          "kafka"
+        ],
+        "count": 446
+      },
+      {
+        "skills": [
+          "kubernetes"
+        ],
+        "count": 422
+      },
+      {
+        "skills": [
+          "python"
+        ],
+        "count": 418
+      },
+      {
+        "skills": [
+          "redis"
+        ],
+        "count": 404
+      }
+    ]
+  },
+  "2": {
+    "keys": 13552,
+    "occurrences": 61694,
+    "top10": [
+      {
+        "skills": [
+          "go",
+          "postgresql"
+        ],
+        "count": 1074
+      },
+      {
+        "skills": [
+          "docker",
+          "go"
+        ],
+        "count": 696
+      },
+      {
+        "skills": [
+          "go",
+          "sql"
+        ],
+        "count": 545
+      },
+      {
+        "skills": [
+          "git",
+          "go"
+        ],
+        "count": 534
+      },
+      {
+        "skills": [
+          "go",
+          "linux"
+        ],
+        "count": 488
+      },
+      {
+        "skills": [
+          "docker",
+          "postgresql"
+        ],
+        "count": 464
+      },
+      {
+        "skills": [
+          "go",
+          "kafka"
+        ],
+        "count": 438
+      },
+      {
+        "skills": [
+          "go",
+          "kubernetes"
+        ],
+        "count": 411
+      },
+      {
+        "skills": [
+          "go",
+          "python"
+        ],
+        "count": 407
+      },
+      {
+        "skills": [
+          "go",
+          "redis"
+        ],
+        "count": 394
+      }
+    ]
+  },
+  "3": {
+    "keys": 89260,
+    "occurrences": 216333,
+    "top10": [
+      {
+        "skills": [
+          "docker",
+          "go",
+          "postgresql"
+        ],
+        "count": 452
+      },
+      {
+        "skills": [
+          "go",
+          "kafka",
+          "postgresql"
+        ],
+        "count": 302
+      },
+      {
+        "skills": [
+          "git",
+          "go",
+          "postgresql"
+        ],
+        "count": 298
+      },
+      {
+        "skills": [
+          "go",
+          "postgresql",
+          "sql"
+        ],
+        "count": 284
+      },
+      {
+        "skills": [
+          "docker",
+          "git",
+          "go"
+        ],
+        "count": 268
+      },
+      {
+        "skills": [
+          "go",
+          "postgresql",
+          "redis"
+        ],
+        "count": 263
+      },
+      {
+        "skills": [
+          "go",
+          "kubernetes",
+          "postgresql"
+        ],
+        "count": 252
+      },
+      {
+        "skills": [
+          "docker",
+          "go",
+          "kubernetes"
+        ],
+        "count": 227
+      },
+      {
+        "skills": [
+          "go",
+          "postgresql",
+          "rabbitmq"
+        ],
+        "count": 227
+      },
+      {
+        "skills": [
+          "git",
+          "go",
+          "sql"
+        ],
+        "count": 214
+      }
+    ]
+  }
+}
