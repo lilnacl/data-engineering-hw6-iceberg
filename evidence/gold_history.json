@@ -1,0 +1,20 @@
+[
+  {
+    "made_current_at": "2026-12-08 11:12:21.269000",
+    "snapshot_id": 6654316125538201564,
+    "parent_id": null,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-08 11:12:22.615000",
+    "snapshot_id": 2170861427363322856,
+    "parent_id": 6654316125538201564,
+    "is_current_ancestor": true
+  },
+  {
+    "made_current_at": "2026-12-08 11:12:23.302000",
+    "snapshot_id": 3364600748464779938,
+    "parent_id": 2170861427363322856,
+    "is_current_ancestor": true
+  }
+]

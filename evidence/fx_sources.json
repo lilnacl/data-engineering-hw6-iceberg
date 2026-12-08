@@ -1,0 +1,20 @@
+[
+  {
+    "currency": "USD",
+    "records": 495,
+    "file": "data/fx/USD.xml",
+    "url": "https://www.cbr.ru/scripts/XML_dynamic.asp?date_req1=01/01/2023&date_req2=31/12/2024&VAL_NM_RQ=R01235"
+  },
+  {
+    "currency": "EUR",
+    "records": 495,
+    "file": "data/fx/EUR.xml",
+    "url": "https://www.cbr.ru/scripts/XML_dynamic.asp?date_req1=01/01/2023&date_req2=31/12/2024&VAL_NM_RQ=R01239"
+  },
+  {
+    "currency": "KZT",
+    "records": 495,
+    "file": "data/fx/KZT.xml",
+    "url": "https://www.cbr.ru/scripts/XML_dynamic.asp?date_req1=01/01/2023&date_req2=31/12/2024&VAL_NM_RQ=R01335"
+  }
+]

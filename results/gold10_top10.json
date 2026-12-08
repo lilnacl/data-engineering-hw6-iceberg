@@ -1,0 +1,308 @@
+{
+  "1": [
+    {
+      "skills": [
+        "go"
+      ],
+      "vacancies": 2354,
+      "salary_n": 693,
+      "median_salary": 239750.0,
+      "k": 1
+    },
+    {
+      "skills": [
+        "postgresql"
+      ],
+      "vacancies": 1117,
+      "salary_n": 371,
+      "median_salary": 239250.0,
+      "k": 1
+    },
+    {
+      "skills": [
+        "docker"
+      ],
+      "vacancies": 716,
+      "salary_n": 268,
+      "median_salary": 225000.0,
+      "k": 1
+    },
+    {
+      "skills": [
+        "sql"
+      ],
+      "vacancies": 563,
+      "salary_n": 202,
+      "median_salary": 225000.0,
+      "k": 1
+    },
+    {
+      "skills": [
+        "git"
+      ],
+      "vacancies": 560,
+      "salary_n": 269,
+      "median_salary": 200000.0,
+      "k": 1
+    },
+    {
+      "skills": [
+        "linux"
+      ],
+      "vacancies": 497,
+      "salary_n": 139,
+      "median_salary": 217500.0,
+      "k": 1
+    },
+    {
+      "skills": [
+        "kafka"
+      ],
+      "vacancies": 446,
+      "salary_n": 100,
+      "median_salary": 255500.0,
+      "k": 1
+    },
+    {
+      "skills": [
+        "kubernetes"
+      ],
+      "vacancies": 422,
+      "salary_n": 99,
+      "median_salary": 261000.0,
+      "k": 1
+    },
+    {
+      "skills": [
+        "python"
+      ],
+      "vacancies": 418,
+      "salary_n": 135,
+      "median_salary": 180000.0,
+      "k": 1
+    },
+    {
+      "skills": [
+        "redis"
+      ],
+      "vacancies": 404,
+      "salary_n": 167,
+      "median_salary": 240000.0,
+      "k": 1
+    }
+  ],
+  "2": [
+    {
+      "skills": [
+        "go",
+        "postgresql"
+      ],
+      "vacancies": 1074,
+      "salary_n": 354,
+      "median_salary": 239875.0,
+      "k": 2
+    },
+    {
+      "skills": [
+        "docker",
+        "go"
+      ],
+      "vacancies": 696,
+      "salary_n": 260,
+      "median_salary": 225000.0,
+      "k": 2
+    },
+    {
+      "skills": [
+        "go",
+        "sql"
+      ],
+      "vacancies": 545,
+      "salary_n": 189,
+      "median_salary": 225000.0,
+      "k": 2
+    },
+    {
+      "skills": [
+        "git",
+        "go"
+      ],
+      "vacancies": 534,
+      "salary_n": 249,
+      "median_salary": 200000.0,
+      "k": 2
+    },
+    {
+      "skills": [
+        "go",
+        "linux"
+      ],
+      "vacancies": 488,
+      "salary_n": 132,
+      "median_salary": 217500.0,
+      "k": 2
+    },
+    {
+      "skills": [
+        "docker",
+        "postgresql"
+      ],
+      "vacancies": 464,
+      "salary_n": 178,
+      "median_salary": 225000.0,
+      "k": 2
+    },
+    {
+      "skills": [
+        "go",
+        "kafka"
+      ],
+      "vacancies": 438,
+      "salary_n": 99,
+      "median_salary": 250000.0,
+      "k": 2
+    },
+    {
+      "skills": [
+        "go",
+        "kubernetes"
+      ],
+      "vacancies": 411,
+      "salary_n": 94,
+      "median_salary": 261000.0,
+      "k": 2
+    },
+    {
+      "skills": [
+        "go",
+        "python"
+      ],
+      "vacancies": 407,
+      "salary_n": 127,
+      "median_salary": 200000.0,
+      "k": 2
+    },
+    {
+      "skills": [
+        "go",
+        "redis"
+      ],
+      "vacancies": 394,
+      "salary_n": 163,
+      "median_salary": 240000.0,
+      "k": 2
+    }
+  ],
+  "3": [
+    {
+      "skills": [
+        "docker",
+        "go",
+        "postgresql"
+      ],
+      "vacancies": 452,
+      "salary_n": 175,
+      "median_salary": 225000.0,
+      "k": 3
+    },
+    {
+      "skills": [
+        "go",
+        "kafka",
+        "postgresql"
+      ],
+      "vacancies": 302,
+      "salary_n": 75,
+      "median_salary": 280000.0,
+      "k": 3
+    },
+    {
+      "skills": [
+        "git",
+        "go",
+        "postgresql"
+      ],
+      "vacancies": 298,
+      "salary_n": 162,
+      "median_salary": 225000.0,
+      "k": 3
+    },
+    {
+      "skills": [
+        "go",
+        "postgresql",
+        "sql"
+      ],
+      "vacancies": 284,
+      "salary_n": 119,
+      "median_salary": 225000.0,
+      "k": 3
+    },
+    {
+      "skills": [
+        "docker",
+        "git",
+        "go"
+      ],
+      "vacancies": 268,
+      "salary_n": 140,
+      "median_salary": 225000.0,
+      "k": 3
+    },
+    {
+      "skills": [
+        "go",
+        "postgresql",
+        "redis"
+      ],
+      "vacancies": 263,
+      "salary_n": 109,
+      "median_salary": 225000.0,
+      "k": 3
+    },
+    {
+      "skills": [
+        "go",
+        "kubernetes",
+        "postgresql"
+      ],
+      "vacancies": 252,
+      "salary_n": 57,
+      "median_salary": 250000.0,
+      "k": 3
+    },
+    {
+      "skills": [
+        "docker",
+        "go",
+        "kubernetes"
+      ],
+      "vacancies": 227,
+      "salary_n": 63,
+      "median_salary": 261000.0,
+      "k": 3
+    },
+    {
+      "skills": [
+        "go",
+        "postgresql",
+        "rabbitmq"
+      ],
+      "vacancies": 227,
+      "salary_n": 89,
+      "median_salary": 275000.0,
+      "k": 3
+    },
+    {
+      "skills": [
+        "git",
+        "go",
+        "sql"
+      ],
+      "vacancies": 214,
+      "salary_n": 103,
+      "median_salary": 225000.0,
+      "k": 3
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "prefix": "20261208T111158Z",
+  "seconds": 26.092099082998175,
+  "bronze_rows": 229388,
+  "silver_rows": 3123,
+  "gold_rows": 103781,
+  "hw3_snapshot": 6654316125538201564,
+  "current_snapshot": 3364600748464779938,
+  "s3_objects": 44,
+  "s3_bytes": 209204964,
+  "versions": [
+    {
+      "k": 1,
+      "stacks": 969,
+      "medians_at_30": 28,
+      "medians_at_10": 70,
+      "newly_available": 42,
+      "frequency_differences": 0,
+      "salary_n_differences": 0,
+      "existing_median_differences": 0
+    },
+    {
+      "k": 2,
+      "stacks": 13552,
+      "medians_at_30": 111,
+      "medians_at_10": 397,
+      "newly_available": 286,
+      "frequency_differences": 0,
+      "salary_n_differences": 0,
+      "existing_median_differences": 0
+    },
+    {
+      "k": 3,
+      "stacks": 89260,
+      "medians_at_30": 128,
+      "medians_at_10": 872,
+      "newly_available": 744,
+      "frequency_differences": 0,
+      "salary_n_differences": 0,
+      "existing_median_differences": 0
+    }
+  ]
+}

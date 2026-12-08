@@ -1,0 +1,13 @@
+{
+  "bronze_rows": 229388,
+  "silver_rows": 3123,
+  "hw3_rows": 103781,
+  "current_rows": 103781,
+  "hw3_snapshot": 6654316125538201564,
+  "current_snapshot": 3364600748464779938,
+  "snapshots": 3,
+  "silver_partitions": 10,
+  "keys_equal": true,
+  "count_differences": 0,
+  "old_median_differences": 0
+}

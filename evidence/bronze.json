@@ -1,0 +1,9 @@
+{
+  "rows": 229388,
+  "columns": 23,
+  "all_string": true,
+  "source_bytes": 847619384,
+  "sha256": "303db922b541e4440906f5a7e8be32fb55e8808f950ffddb8c272f1548212a65",
+  "location": "s3://hh-hw6/20261208T111158Z/bronze/vacancies",
+  "snapshot_id": 4045276971558772965
+}

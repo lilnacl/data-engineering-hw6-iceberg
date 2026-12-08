@@ -1,0 +1,20 @@
+{
+  "bronze": {
+    "schema": "table {\n  1: source: optional string\n  2: vacancy_id: optional string\n  3: status: optional string\n  4: snapshot_date: optional string\n  5: published_at: optional string\n  6: area: optional string\n  7: employer_id: optional string\n  8: employer_inn: optional string\n  9: employer_ogrn: optional string\n  10: employer_name: optional string\n  11: name: optional string\n  12: role: optional string\n  13: sphere: optional string\n  14: salary_from: optional string\n  15: salary_to: optional string\n  16: currency: optional string\n  17: gross: optional string\n  18: experience: optional string\n  19: schedule: optional string\n  20: employment: optional string\n  21: key_skills: optional string\n  22: description: optional string\n  23: url: optional string\n}",
+    "partition_spec": "[]",
+    "metadata_location": "s3://hh-hw6/20261208T111158Z/bronze/vacancies/metadata/00001-dc667e29-a3c2-4230-8151-f22918086b3b.metadata.json",
+    "location": "s3://hh-hw6/20261208T111158Z/bronze/vacancies"
+  },
+  "silver": {
+    "schema": "table {\n  1: currency: optional string\n  2: published_at: optional date\n  3: source: optional string\n  4: vacancy_id: optional long\n  5: status: optional string\n  6: snapshot_date: optional date\n  7: area: optional string\n  8: employer_id: optional long\n  9: employer_inn: optional string\n  10: employer_ogrn: optional string\n  11: employer_name: optional string\n  12: name: optional string\n  13: role: optional string\n  14: sphere: optional string\n  15: salary_from: optional double\n  16: salary_to: optional double\n  17: gross: optional boolean\n  18: experience: optional string\n  19: schedule: optional string\n  20: employment: optional string\n  21: key_skills: optional string\n  22: description: optional string\n  23: url: optional string\n  24: skills: required list<string>\n  25: rub_rate: optional double\n  26: salary_hw3: optional double\n  27: salary_net_rub: optional double\n}",
+    "partition_spec": "[\n  1000: published_month: month(2)\n]",
+    "metadata_location": "s3://hh-hw6/20261208T111158Z/silver/vacancies/metadata/00002-d9fcda0d-5d4d-4117-8350-f13b8acd5b34.metadata.json",
+    "location": "s3://hh-hw6/20261208T111158Z/silver/vacancies"
+  },
+  "gold": {
+    "schema": "table {\n  1: skills: required list<string>\n  2: vacancies: required long\n  3: salary_n: required long\n  4: median_salary: optional double\n  5: k: required int\n}",
+    "partition_spec": "[]",
+    "metadata_location": "s3://hh-hw6/20261208T111158Z/gold/stacks/metadata/00003-01179073-dc03-44a3-bd6d-11c3f8c21da1.metadata.json",
+    "location": "s3://hh-hw6/20261208T111158Z/gold/stacks"
+  }
+}

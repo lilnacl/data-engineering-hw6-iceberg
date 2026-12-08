@@ -1,0 +1,226 @@
+{
+  "bucket": "hh-hw6",
+  "prefix": "20261208T111158Z",
+  "objects": [
+    {
+      "key": "20261208T111158Z/bronze/vacancies/data/00000-0-da842c5b-f2ab-4431-8606-bf76be3295d7.parquet",
+      "bytes": 16379629,
+      "etag": "\"39f93bcb62ab473812718f1b0fc7e79d-2\""
+    },
+    {
+      "key": "20261208T111158Z/bronze/vacancies/data/00000-1-da842c5b-f2ab-4431-8606-bf76be3295d7.parquet",
+      "bytes": 16407899,
+      "etag": "\"1092c830fb59d5fda7fd53455b717c5f-2\""
+    },
+    {
+      "key": "20261208T111158Z/bronze/vacancies/data/00000-10-da842c5b-f2ab-4431-8606-bf76be3295d7.parquet",
+      "bytes": 16769637,
+      "etag": "\"b2549488641a8778ad9a11b81e0fc550-2\""
+    },
+    {
+      "key": "20261208T111158Z/bronze/vacancies/data/00000-11-da842c5b-f2ab-4431-8606-bf76be3295d7.parquet",
+      "bytes": 16794503,
+      "etag": "\"e05814a62b9c3efc8045447044472ed1-2\""
+    },
+    {
+      "key": "20261208T111158Z/bronze/vacancies/data/00000-12-da842c5b-f2ab-4431-8606-bf76be3295d7.parquet",
+      "bytes": 10806879,
+      "etag": "\"60aebbc1cf341cb6b05c0e2de1ca8487-2\""
+    },
+    {
+      "key": "20261208T111158Z/bronze/vacancies/data/00000-2-da842c5b-f2ab-4431-8606-bf76be3295d7.parquet",
+      "bytes": 15620418,
+      "etag": "\"462f786e761f81066416691fcc1cc1a6-2\""
+    },
+    {
+      "key": "20261208T111158Z/bronze/vacancies/data/00000-3-da842c5b-f2ab-4431-8606-bf76be3295d7.parquet",
+      "bytes": 16090186,
+      "etag": "\"64a1946143a9823a93bfe488577f5500-2\""
+    },
+    {
+      "key": "20261208T111158Z/bronze/vacancies/data/00000-4-da842c5b-f2ab-4431-8606-bf76be3295d7.parquet",
+      "bytes": 15586312,
+      "etag": "\"d6ce3aa6748b874e2c24a90d0cf0a368-2\""
+    },
+    {
+      "key": "20261208T111158Z/bronze/vacancies/data/00000-5-da842c5b-f2ab-4431-8606-bf76be3295d7.parquet",
+      "bytes": 15852882,
+      "etag": "\"4c35b4d9067a92deb770130357734c41-2\""
+    },
+    {
+      "key": "20261208T111158Z/bronze/vacancies/data/00000-6-da842c5b-f2ab-4431-8606-bf76be3295d7.parquet",
+      "bytes": 16547597,
+      "etag": "\"1bbc8080a4ecb2388568e1162819d256-2\""
+    },
+    {
+      "key": "20261208T111158Z/bronze/vacancies/data/00000-7-da842c5b-f2ab-4431-8606-bf76be3295d7.parquet",
+      "bytes": 16303130,
+      "etag": "\"23c362f17215a92a6617739e8b1fbdef-2\""
+    },
+    {
+      "key": "20261208T111158Z/bronze/vacancies/data/00000-8-da842c5b-f2ab-4431-8606-bf76be3295d7.parquet",
+      "bytes": 16330457,
+      "etag": "\"699a33943f9df4f9edbe1561208685c3-2\""
+    },
+    {
+      "key": "20261208T111158Z/bronze/vacancies/data/00000-9-da842c5b-f2ab-4431-8606-bf76be3295d7.parquet",
+      "bytes": 15756501,
+      "etag": "\"18c5883a0e4d37ad998688eba55bb243-2\""
+    },
+    {
+      "key": "20261208T111158Z/bronze/vacancies/metadata/00000-75ef33cb-91d2-418f-a67e-6773348e9824.metadata.json",
+      "bytes": 2072,
+      "etag": "\"6ed2af07b43d92f61782e1b609b61e53-1\""
+    },
+    {
+      "key": "20261208T111158Z/bronze/vacancies/metadata/00001-dc667e29-a3c2-4230-8151-f22918086b3b.metadata.json",
+      "bytes": 2962,
+      "etag": "\"6de4ab49f0839cbd55661ea70acae09a-1\""
+    },
+    {
+      "key": "20261208T111158Z/bronze/vacancies/metadata/da842c5b-f2ab-4431-8606-bf76be3295d7-m0.avro",
+      "bytes": 16077,
+      "etag": "\"8471ee43ea6cf93c9c64643453c2ecf8-1\""
+    },
+    {
+      "key": "20261208T111158Z/bronze/vacancies/metadata/snap-4045276971558772965-0-da842c5b-f2ab-4431-8606-bf76be3295d7.avro",
+      "bytes": 1791,
+      "etag": "\"8929cdc9419be1aaf6bbd675f2501a1a-1\""
+    },
+    {
+      "key": "20261208T111158Z/gold/stacks/data/00000-0-0bff1f11-56eb-43bd-acbc-7e13cf81f5f3.parquet",
+      "bytes": 469116,
+      "etag": "\"fadcf746f95cd9926a8ed78794cf7e00-1\""
+    },
+    {
+      "key": "20261208T111158Z/gold/stacks/data/00000-0-f2664ff7-3bdb-469c-a91b-632337c45a14.parquet",
+      "bytes": 466204,
+      "etag": "\"93be6dfd08de37e5695bf4bf86712f6b-1\""
+    },
+    {
+      "key": "20261208T111158Z/gold/stacks/metadata/00000-43e03277-3ee1-48cd-bf58-e9b547a7a301.metadata.json",
+      "bytes": 1009,
+      "etag": "\"5f99e7e042b39f86febf0579dba7a33d-1\""
+    },
+    {
+      "key": "20261208T111158Z/gold/stacks/metadata/00001-7e50a71d-77e8-4a0f-9c28-4b0f55114625.metadata.json",
+      "bytes": 1871,
+      "etag": "\"87a5b5663bc992b7144d4a0ce94c92d5-1\""
+    },
+    {
+      "key": "20261208T111158Z/gold/stacks/metadata/00002-3f5f1b2f-6c17-4a04-a733-93c92d98377d.metadata.json",
+      "bytes": 2082,
+      "etag": "\"405a1321be88af7a80ec56384d4dd08c-1\""
+    },
+    {
+      "key": "20261208T111158Z/gold/stacks/metadata/00003-01179073-dc03-44a3-bd6d-11c3f8c21da1.metadata.json",
+      "bytes": 3550,
+      "etag": "\"2d7fe0b06d73d3e20930870551fa1822-1\""
+    },
+    {
+      "key": "20261208T111158Z/gold/stacks/metadata/0bff1f11-56eb-43bd-acbc-7e13cf81f5f3-m0.avro",
+      "bytes": 4584,
+      "etag": "\"3f5b80ce62717f8ef6129aa9b6cc535c-1\""
+    },
+    {
+      "key": "20261208T111158Z/gold/stacks/metadata/24dbe943-ca6a-41d3-b1e4-3e129ffe2d4b-m0.avro",
+      "bytes": 4587,
+      "etag": "\"afbd0cc90808d8d7467376e39e08f596-1\""
+    },
+    {
+      "key": "20261208T111158Z/gold/stacks/metadata/f2664ff7-3bdb-469c-a91b-632337c45a14-m0.avro",
+      "bytes": 4587,
+      "etag": "\"efb1414de54e49ae559c50da898cd903-1\""
+    },
+    {
+      "key": "20261208T111158Z/gold/stacks/metadata/snap-2170861427363322856-0-24dbe943-ca6a-41d3-b1e4-3e129ffe2d4b.avro",
+      "bytes": 1800,
+      "etag": "\"9495340eb73c72fb3a75a2c9f78ba7b2-1\""
+    },
+    {
+      "key": "20261208T111158Z/gold/stacks/metadata/snap-3364600748464779938-0-0bff1f11-56eb-43bd-acbc-7e13cf81f5f3.avro",
+      "bytes": 1800,
+      "etag": "\"f07728062ad1e51e043ee10dcdff1e93-1\""
+    },
+    {
+      "key": "20261208T111158Z/gold/stacks/metadata/snap-6654316125538201564-0-f2664ff7-3bdb-469c-a91b-632337c45a14.avro",
+      "bytes": 1787,
+      "etag": "\"235f678083741547aaefd7bd4f183da8-1\""
+    },
+    {
+      "key": "20261208T111158Z/silver/vacancies/data/published_month=2023-12/00000-5-ab825276-5646-4ae4-a8be-aca54633b314.parquet",
+      "bytes": 180346,
+      "etag": "\"566f21deea79e98df9cf26f18012b552-1\""
+    },
+    {
+      "key": "20261208T111158Z/silver/vacancies/data/published_month=2024-01/00000-6-ab825276-5646-4ae4-a8be-aca54633b314.parquet",
+      "bytes": 140060,
+      "etag": "\"0c062fc95c98ecc25f4561db18a65718-1\""
+    },
+    {
+      "key": "20261208T111158Z/silver/vacancies/data/published_month=2024-02/00000-0-ab825276-5646-4ae4-a8be-aca54633b314.parquet",
+      "bytes": 288304,
+      "etag": "\"4aaa74a6c4f5b8bfaa85c75977977674-1\""
+    },
+    {
+      "key": "20261208T111158Z/silver/vacancies/data/published_month=2024-03/00000-2-ab825276-5646-4ae4-a8be-aca54633b314.parquet",
+      "bytes": 434534,
+      "etag": "\"464e37541162a718475bf24b6a2ea237-1\""
+    },
+    {
+      "key": "20261208T111158Z/silver/vacancies/data/published_month=2024-04/00000-7-ab825276-5646-4ae4-a8be-aca54633b314.parquet",
+      "bytes": 150384,
+      "etag": "\"ab903cebba7d759f508b316d6c07391d-1\""
+    },
+    {
+      "key": "20261208T111158Z/silver/vacancies/data/published_month=2024-05/00000-8-ab825276-5646-4ae4-a8be-aca54633b314.parquet",
+      "bytes": 222634,
+      "etag": "\"e1274be22f223d90c4fa6fd98f5be7eb-1\""
+    },
+    {
+      "key": "20261208T111158Z/silver/vacancies/data/published_month=2024-06/00000-9-ab825276-5646-4ae4-a8be-aca54633b314.parquet",
+      "bytes": 133114,
+      "etag": "\"d52124c6e0b813457ea89c297c9bfd92-1\""
+    },
+    {
+      "key": "20261208T111158Z/silver/vacancies/data/published_month=2024-07/00000-4-ab825276-5646-4ae4-a8be-aca54633b314.parquet",
+      "bytes": 296969,
+      "etag": "\"36c84b2f40edfabad889cc3f3a59bf95-1\""
+    },
+    {
+      "key": "20261208T111158Z/silver/vacancies/data/published_month=2024-08/00000-3-ab825276-5646-4ae4-a8be-aca54633b314.parquet",
+      "bytes": 644372,
+      "etag": "\"518d1a01e60e77540d4414f159fd0803-1\""
+    },
+    {
+      "key": "20261208T111158Z/silver/vacancies/data/published_month=2024-09/00000-1-ab825276-5646-4ae4-a8be-aca54633b314.parquet",
+      "bytes": 457454,
+      "etag": "\"d0934d26915003cd33e26bde4cd5a429-1\""
+    },
+    {
+      "key": "20261208T111158Z/silver/vacancies/metadata/00000-29b78288-d8d3-42d3-ab15-9b75fd248d63.metadata.json",
+      "bytes": 2380,
+      "etag": "\"fa9b28ffcc9ee5ed83f59aa9ed003a7d-1\""
+    },
+    {
+      "key": "20261208T111158Z/silver/vacancies/metadata/00001-e7588ef9-8c3b-4a31-9593-06140e3126bb.metadata.json",
+      "bytes": 2643,
+      "etag": "\"8228bf428bd4de1db442162ade18c1dd-1\""
+    },
+    {
+      "key": "20261208T111158Z/silver/vacancies/metadata/00002-d9fcda0d-5d4d-4117-8350-f13b8acd5b34.metadata.json",
+      "bytes": 3519,
+      "etag": "\"615f412e4ca56aba1569e9938da8b85d-1\""
+    },
+    {
+      "key": "20261208T111158Z/silver/vacancies/metadata/ab825276-5646-4ae4-a8be-aca54633b314-m0.avro",
+      "bytes": 14541,
+      "etag": "\"5751f7afd28e366be035cfad1a4f0895-1\""
+    },
+    {
+      "key": "20261208T111158Z/silver/vacancies/metadata/snap-729696153707416117-0-ab825276-5646-4ae4-a8be-aca54633b314.avro",
+      "bytes": 1801,
+      "etag": "\"a2730c242b419a561ce9fb348de9ee44-1\""
+    }
+  ]
+}

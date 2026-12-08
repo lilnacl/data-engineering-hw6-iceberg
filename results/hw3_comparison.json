@@ -1,0 +1,19 @@
+{
+  "legacy_rule_differences": {
+    "frequencies": 0,
+    "salary_counts": 0,
+    "medians": 0
+  },
+  "top10_frequency_matches": {
+    "1": true,
+    "2": true,
+    "3": true
+  },
+  "saved_salary_effects_checked": 843,
+  "saved_salary_effects_differences": 0,
+  "new_salary_rules_changes": {
+    "salary_n_changed": 17939,
+    "median_changed_at_30": 203
+  },
+  "explanation": "ДЗ3: только RUR, gross=false; зарплатные эффекты с порогом 10. ДЗ5: все доступные валюты, курс ЦБ на дату публикации, gross=true умножается на 0.87; первая версия медиан с порогом 30."
+}

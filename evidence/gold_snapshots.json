@@ -1,0 +1,161 @@
+[
+  {
+    "committed_at": "2026-12-08 11:12:21.269000",
+    "snapshot_id": 6654316125538201564,
+    "parent_id": null,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/20261208T111158Z/gold/stacks/metadata/snap-6654316125538201564-0-f2664ff7-3bdb-469c-a91b-632337c45a14.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "466204"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "103781"
+      ],
+      [
+        "salary-threshold",
+        "30"
+      ],
+      [
+        "version",
+        "hw3"
+      ],
+      [
+        "total-data-files",
+        "1"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "103781"
+      ],
+      [
+        "total-files-size",
+        "466204"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-08 11:12:22.615000",
+    "snapshot_id": 2170861427363322856,
+    "parent_id": 6654316125538201564,
+    "operation": "delete",
+    "manifest_list": "s3://hh-hw6/20261208T111158Z/gold/stacks/metadata/snap-2170861427363322856-0-24dbe943-ca6a-41d3-b1e4-3e129ffe2d4b.avro",
+    "summary": [
+      [
+        "removed-files-size",
+        "466204"
+      ],
+      [
+        "deleted-data-files",
+        "1"
+      ],
+      [
+        "deleted-records",
+        "103781"
+      ],
+      [
+        "salary-threshold",
+        "10"
+      ],
+      [
+        "version",
+        "threshold10"
+      ],
+      [
+        "total-data-files",
+        "0"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "0"
+      ],
+      [
+        "total-files-size",
+        "0"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-08 11:12:23.302000",
+    "snapshot_id": 3364600748464779938,
+    "parent_id": 2170861427363322856,
+    "operation": "append",
+    "manifest_list": "s3://hh-hw6/20261208T111158Z/gold/stacks/metadata/snap-3364600748464779938-0-0bff1f11-56eb-43bd-acbc-7e13cf81f5f3.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "469116"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "103781"
+      ],
+      [
+        "salary-threshold",
+        "10"
+      ],
+      [
+        "version",
+        "threshold10"
+      ],
+      [
+        "total-data-files",
+        "1"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "103781"
+      ],
+      [
+        "total-files-size",
+        "469116"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  }
+]

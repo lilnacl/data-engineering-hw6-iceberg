@@ -1,0 +1,180 @@
+{
+  "summary": [
+    {
+      "k": 1,
+      "stacks": 969,
+      "medians_at_30": 28,
+      "medians_at_10": 70,
+      "newly_available": 42,
+      "frequency_differences": 0,
+      "salary_n_differences": 0,
+      "existing_median_differences": 0
+    },
+    {
+      "k": 2,
+      "stacks": 13552,
+      "medians_at_30": 111,
+      "medians_at_10": 397,
+      "newly_available": 286,
+      "frequency_differences": 0,
+      "salary_n_differences": 0,
+      "existing_median_differences": 0
+    },
+    {
+      "k": 3,
+      "stacks": 89260,
+      "medians_at_30": 128,
+      "medians_at_10": 872,
+      "newly_available": 744,
+      "frequency_differences": 0,
+      "salary_n_differences": 0,
+      "existing_median_differences": 0
+    }
+  ],
+  "examples": [
+    {
+      "skills": [
+        "java"
+      ],
+      "k": 1,
+      "old_vacancies": 130,
+      "new_vacancies": 130,
+      "old_salary_n": 17,
+      "new_salary_n": 17,
+      "old_median": null,
+      "new_median": 150000.0
+    },
+    {
+      "skills": [
+        "c++"
+      ],
+      "k": 1,
+      "old_vacancies": 122,
+      "new_vacancies": 122,
+      "old_salary_n": 26,
+      "new_salary_n": 26,
+      "old_median": null,
+      "new_median": 200000.0
+    },
+    {
+      "skills": [
+        "apache kafka"
+      ],
+      "k": 1,
+      "old_vacancies": 107,
+      "new_vacancies": 107,
+      "old_salary_n": 20,
+      "new_salary_n": 20,
+      "old_median": null,
+      "new_median": 262500.0
+    },
+    {
+      "skills": [
+        "elasticsearch"
+      ],
+      "k": 1,
+      "old_vacancies": 92,
+      "new_vacancies": 92,
+      "old_salary_n": 20,
+      "new_salary_n": 20,
+      "old_median": null,
+      "new_median": 262500.0
+    },
+    {
+      "skills": [
+        "nosql"
+      ],
+      "k": 1,
+      "old_vacancies": 88,
+      "new_vacancies": 88,
+      "old_salary_n": 20,
+      "new_salary_n": 20,
+      "old_median": null,
+      "new_median": 221250.0
+    },
+    {
+      "skills": [
+        "http"
+      ],
+      "k": 1,
+      "old_vacancies": 80,
+      "new_vacancies": 80,
+      "old_salary_n": 16,
+      "new_salary_n": 16,
+      "old_median": null,
+      "new_median": 205052.5
+    },
+    {
+      "skills": [
+        "c/c++"
+      ],
+      "k": 1,
+      "old_vacancies": 70,
+      "new_vacancies": 70,
+      "old_salary_n": 14,
+      "new_salary_n": 14,
+      "old_median": null,
+      "new_median": 200050.0
+    },
+    {
+      "skills": [
+        "c#"
+      ],
+      "k": 1,
+      "old_vacancies": 67,
+      "new_vacancies": 67,
+      "old_salary_n": 24,
+      "new_salary_n": 24,
+      "old_median": null,
+      "new_median": 117100.0
+    },
+    {
+      "skills": [
+        "ms sql"
+      ],
+      "k": 1,
+      "old_vacancies": 56,
+      "new_vacancies": 56,
+      "old_salary_n": 16,
+      "new_salary_n": 16,
+      "old_median": null,
+      "new_median": 167000.0
+    },
+    {
+      "skills": [
+        "английский язык"
+      ],
+      "k": 1,
+      "old_vacancies": 55,
+      "new_vacancies": 55,
+      "old_salary_n": 24,
+      "new_salary_n": 24,
+      "old_median": null,
+      "new_median": 245000.0
+    },
+    {
+      "skills": [
+        "работа в команде"
+      ],
+      "k": 1,
+      "old_vacancies": 53,
+      "new_vacancies": 53,
+      "old_salary_n": 12,
+      "new_salary_n": 12,
+      "old_median": null,
+      "new_median": 225000.0
+    },
+    {
+      "skills": [
+        "solid"
+      ],
+      "k": 1,
+      "old_vacancies": 51,
+      "new_vacancies": 51,
+      "old_salary_n": 18,
+      "new_salary_n": 18,
+      "old_median": null,
+      "new_median": 250000.0
+    }
+  ]
+}

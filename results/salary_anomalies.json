@@ -1,0 +1,11 @@
+[
+  {
+    "vacancy_id": 92962216,
+    "name": "Golang Developer",
+    "salary_from": 200.0,
+    "salary_to": 330.0,
+    "currency": "RUR",
+    "gross": true,
+    "salary_net_rub": null
+  }
+]
